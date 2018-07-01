@@ -1,4 +1,4 @@
-# CookieApp
+# CookiesApp
 I want help in this application It cost me a few days but it was not published on app store
 and these errors:Performance - App Completeness
 
